@@ -82,9 +82,9 @@ export default function BlogPage() {
   <div className="absolute inset-0 bg-black/50 flex items-center justify-center">
   <div className="text-center px-4 sm:px-6 max-w-5xl mx-auto 0 pb-10">
   
-    <h2 className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-serif text-white mb-6 leading-tight">
+    <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-serif text-white mb-6 leading-tight">
       Relaxio Spa Blog
-    </h2>
+    </h1>
 
     <p className="text-amber-700 sm:text-lg md:text-xl text-stone-200 max-w-3xl mx-auto leading-relaxed font-light">
       Discover wellness tips, massage benefits, spa therapies, and relaxation guides from the best spa in Gomti Nagar Lucknow.
