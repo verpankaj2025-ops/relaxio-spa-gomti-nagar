@@ -12,7 +12,7 @@ export function getLocalBusinessSchema() {
     "@id": `${baseUrl}/#spa`,
     "url": baseUrl,
     "telephone": "+917081891995",
-    "priceRange": "₹1499 - ₹8999",
+    "priceRange": "₹999 - ₹6,499",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "2nd Floor, 4/526, Vivek Khand 4, Gomti Nagar",
@@ -45,8 +45,8 @@ export function getLocalBusinessSchema() {
     ],
 
     "sameAs": [
-      "https://www.facebook.com/profile.php?id=61570999326665",
-      "https://www.instagram.com/relaxio_spa_gomti_nagar",
+      "https://www.instagram.com/relaxio_spa_lko/",
+      "https://www.facebook.com/profile.php?id=61589844524555",
     ]
   };
 }
@@ -112,11 +112,6 @@ export function getWebsiteSchema() {
     "@type": "WebSite",
     "name": "Relaxio Spa",
     "url": baseUrl,
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": `${baseUrl}/search?q={search_term_string}`,
-      "query-input": "required name=search_term_string"
-    }
   };
 }
 
