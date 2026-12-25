@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
+import Image from 'next/image';
 
 import { getPost } from '@/lib/blog';
 import ExploreMore from '@/components/services/ExploreMore';
@@ -153,6 +154,18 @@ export default async function BlogPost({
             {post.title}
           </h1>
         </header>
+
+        <div className="relative mb-12 overflow-hidden rounded-[32px] bg-stone-100">
+          <Image
+            src={post.image || '/images/spa.avif'}
+            alt={post.title}
+            width={1200}
+            height={630}
+            priority
+            sizes="(max-width: 896px) 100vw, 896px"
+            className="h-auto w-full object-cover"
+          />
+        </div>
 
         <div
           className="
