@@ -1,4 +1,18 @@
+---
 title: "Thai Massage Benefits in Lucknow: Stretching, Relaxation & Flexibility"
+description: "Learn the benefits of Thai Massage in Lucknow, how stretching-based therapy works, who may prefer it, how it compares with Balinese and Deep Tissue Massage, and current package options at Relaxio Spa."
+image: "/images/blog/thai-massage.avif"
+keywords:
+  - thai massage benefits
+  - thai massage benefits lucknow
+  - thai massage in lucknow
+  - thai massage gomti nagar
+  - best thai massage in gomti nagar
+  - stretching massage lucknow
+  - thai massage price lucknow
+---
+
+Thai Massage Benefits in Lucknow: Stretching, Relaxation & Flexibility"
 description: "Learn the benefits of Thai Massage in Lucknow, how stretching-based therapy works, who may prefer it, how it compares with Balinese and Deep Tissue Massage, and current package options at Relaxio Spa."
 image: "/images/blog/thai-massage.avif"
 
