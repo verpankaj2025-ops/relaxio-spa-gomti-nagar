@@ -113,7 +113,7 @@ const structuredData = {
       name: 'Relaxio Spa',
       url: SITE_URL,
       telephone: ['+917081891995', '+919455671995'],
-      priceRange: '₹2,499 - ₹6,499',
+      priceRange: '₹999 - ₹6,499',
       image: `${SITE_URL}/images/spa.avif`,
       address: {
         '@type': 'PostalAddress',
